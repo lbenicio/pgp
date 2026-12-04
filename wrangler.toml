@@ -5,6 +5,6 @@ preview_urls = false
 routes = [{ pattern = "pgp.lbenicio.dev", custom_domain = true }]
 
 [assets]
-directory = "./dist"
+directory = "./src"
 not_found_handling = "404-page"
 html_handling = "auto-trailing-slash"
