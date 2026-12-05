@@ -45,7 +45,7 @@ preview: ## Preview the static Worker locally
 	$(WRANGLER) dev --config wrangler.toml
 
 deploy: build ## Validate and deploy the static Worker to Cloudflare
-	$(WRANGLER) deploy --config wrangler.toml
+	bash scripts/deploy.sh
 
 migrate: ## Static Workers do not define database migrations
 	@echo 'No database migrations are defined for $(APP).'
