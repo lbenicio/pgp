@@ -1,12 +1,19 @@
 name = "pgp"
+main = "scripts/health-worker.js"
 # Cloudflare Workers Builds deploy command: bash scripts/deploy.sh
 compatibility_date = "2026-11-14"
 workers_dev = false
 preview_urls = false
 routes = [{ pattern = "pgp.lbenicio.dev", custom_domain = true }]
 
+[vars]
+APP_NAME = "pgp"
+APP_VERSION = "1.0.3"
+
 [assets]
 directory = "./src"
+binding = "ASSETS"
+run_worker_first = ["/health", "/health/*"]
 not_found_handling = "404-page"
 html_handling = "auto-trailing-slash"
 
