@@ -1,4 +1,4 @@
-const HEALTH_PATHS = new Set(["/health", "/health/ping", "/health/version"]);
+const HEALTH_PATHS = new Set(["/health", "/health/ping", "/health/status", "/health/version"]);
 
 function jsonResponse(request, value, status = 200) {
   return new Response(request.method === "HEAD" ? null : JSON.stringify(value), {

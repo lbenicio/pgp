@@ -7,9 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+
+## [1.1.0] - 2026-12-06
+
 ### Added
 
-- Expose lightweight `/health`, `/health/ping`, and `/health/version` endpoints.
+- Expose lightweight `/health`, `/health/ping`, `/health/status`, and `/health/version` endpoints.
 - Keep the version endpoint synchronized when preparing semantic releases.
 
 ## [1.0.3] - 2026-11-11
